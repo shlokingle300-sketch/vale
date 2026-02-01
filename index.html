@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>Be My Valentine</title>
+
+  <style>
+
+    body {
+
+      height: 100vh;
+
+      margin: 0;
+
+      display: flex;
+
+      justify-content: center;
+
+      align-items: center;
+
+      background: linear-gradient(135deg, #ffd6e8, #ffeef6);
+
+      font-family: Arial, sans-serif;
+
+    }
+
+
+
+    .card {
+
+      background: #fff;
+
+      padding: 40px;
+
+      border-radius: 20px;
+
+      text-align: center;
+
+      width: 320px;
+
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+
+      position: relative;
+
+    }
+
+
+
+    .emoji {
+
+      font-size: 60px;
+
+      margin-bottom: 15px;
+
+    }
+
+
+
+    h2 {
+
+      margin-bottom: 25px;
+
+    }
+
+
+
+    .buttons {
+
+      position: relative;
+
+      height: 60px;
+
+    }
+
+
+
+    button {
+
+      padding: 10px 22px;
+
+      border-radius: 25px;
+
+      border: none;
+
+      font-size: 16px;
+
+      cursor: pointer;
+
+    }
+
+
+
+    #yes {
+
+      background: #ff4d6d;
+
+      color: white;
+
+    }
+
+
+
+    #no {
+
+      position: absolute;
+
+      left: 120px;
+
+      background: #ddd;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+
+
+  <div class="card">
+
+    <div class="emoji">🐱💗</div>
+
+    <h2>Will you be my Valentine?</h2>
+
+
+
+    <div class="buttons">
+
+      <button id="yes" onclick="yesClicked()">Yes</button>
+
+      <button id="no">No</button>
+
+    </div>
+
+  </div>
+
+
+
+  <script>
+
+    const noBtn = document.getElementById("no");
+
+
+
+    noBtn.addEventListener("mouseenter", () => {
+
+      const maxX = 250;
+
+      const maxY = 100;
+
+
+
+      const x = Math.random() * maxX;
+
+      const y = Math.random() * maxY;
+
+
+
+      noBtn.style.left = x + "px";
+
+      noBtn.style.top = y + "px";
+
+    });
+
+
+
+    function yesClicked() {
+
+      document.body.innerHTML = `
+
+        <h1 style="
+
+          font-family: Arial;
+
+          color: #ff4d6d;
+
+          text-align: center;">
+
+          💖 YAYYY!!! 💖<br>
+
+          Best decision ever 😌
+
+        </h1>
+
+      `;
+
+    }
+
+  </script>
+
+
+
+</body>
+
+</html>
